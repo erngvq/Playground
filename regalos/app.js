@@ -28,151 +28,308 @@ const encoder = new TextEncoder();
 // =========================================
 
 const assignmentData = {
+    {
   "version": 3,
   "iterations": 200000,
   "participants": [
     {
-      "id": "de9d79cd21dd2686c3717661",
-      "salt": "uC7dEJdXhsCxWcji2MVJeA==",
+      "id": "8196ab249857e832a0340535",
+      "salt": "R8TxsIBgyJWcX6RqX3QhTQ==",
       "name": {
-        "iv": "NDAS/TC8iF7zuQ7X",
-        "ciphertext": "B8sgTrRN3pgDvGmG8ceYYyfjigrLyck="
+        "iv": "aV3L1qtnOPkkRiWU",
+        "ciphertext": "my43fQcapVnKcp0FlJjAOqdFXostNk8="
       },
       "assignment": {
-        "iv": "boAmcF9QnJv9PQAb",
-        "ciphertext": "5XTeW/+xIrr/jZ1JZ19teinbylE0hA=="
+        "iv": "+8nTDq2x+il7qTBk",
+        "ciphertext": "Zhc1aqdcF0So+TCpGtSdhkEaTZjW1fY="
       }
     },
     {
-      "id": "467f7187285f15ab1df0647e",
-      "salt": "xa1vns/XLQDYZcrISedmuA==",
+      "id": "e3872b22eb4c0ed4eb374e52",
+      "salt": "G1bcm0wC8U/cwH7329GWYQ==",
       "name": {
-        "iv": "TysL2WgZnoNF+XGE",
-        "ciphertext": "zjDP9yyo2KA/3jelgi79epbHyZ0PGA=="
+        "iv": "2ZPdyVvyavvDwu4k",
+        "ciphertext": "Gtk7zXF+F+bx7RMilk3b6vqojCy1g20="
       },
       "assignment": {
-        "iv": "QPzS6psRGXhXgGRe",
-        "ciphertext": "2jKkVU2C97G1JztpzEo0krtcBSgSHw=="
+        "iv": "8eyUvQ+NmnPazVRj",
+        "ciphertext": "M+YohAheQ/9188O+tD+8ocro7LMn7r8="
       }
     },
     {
-      "id": "8b6a0d8c87022a0eeed57472",
-      "salt": "N/YBBm7XM37bq83FBWSdGg==",
+      "id": "a627c5aedfc3759bbfb71789",
+      "salt": "9cxEpx4oyDXdC3G6h4lLRQ==",
       "name": {
-        "iv": "NnsvVgVBUEhPAI1+",
-        "ciphertext": "WvfJEQohUow/tvS4g3krfj6hrs8bjQ=="
+        "iv": "e92UMyoWMg85LMhy",
+        "ciphertext": "TsVLLPtP1VBZbF/eNeOfZqeM6Bc/EyE="
       },
       "assignment": {
-        "iv": "a/bySBC2h37zEXGu",
-        "ciphertext": "UkCzD9TVFRDyTRxTRG6HpdzF5BcJvM8="
+        "iv": "ctvABI2Ur0s2n8BT",
+        "ciphertext": "0sJru8MmqWvOylp8HEFh966b7g=="
       }
     },
     {
-      "id": "a467031976741fbdae812856",
-      "salt": "JWPqE9UTpDzlxKAT8kE8hw==",
+      "id": "0f9333c251b94c94c529f885",
+      "salt": "r+zylFXpfSo9DIU7jIop6Q==",
       "name": {
-        "iv": "n/koXQPDT+GB4RyS",
-        "ciphertext": "/OQaIeLUYPjTIWU8k9e7OWsvSPDnfRo="
+        "iv": "mFKyDwWZBAg3qB86",
+        "ciphertext": "Z2Hpssp71i96z54jOt+a6DTgkw=="
       },
       "assignment": {
-        "iv": "7yWdbQCuJBxPsfcB",
-        "ciphertext": "GopmrL4pC2G7huwVhx43rMIwMnT1SBs="
+        "iv": "nMfSBm+oWkEKTyBu",
+        "ciphertext": "4QWov6Rk2U126b/xusIBhN0Kk8jT3BA="
       }
     },
     {
-      "id": "21b85d1efda4b605c696d9b4",
-      "salt": "ddGggzUfDMCOMSaWm6O8Yw==",
+      "id": "ffe664e9c4a4b82d0a70edcc",
+      "salt": "wUIQRxz2cJvEccyIZCGEJw==",
       "name": {
-        "iv": "SJfIkaPBpbxxsYkY",
-        "ciphertext": "5P6bTQVkIy/yKscHAvOo92NiLkv3Gx4="
+        "iv": "8NMXea9rwXj0yqW6",
+        "ciphertext": "UZuvcs+2vmgixnhQGX4g/8MUZnyOElY="
       },
       "assignment": {
-        "iv": "EstU0pfplOLTGSBq",
-        "ciphertext": "kPQBaSAFIt2QyqS8A1QPeYPyxuDeRw=="
+        "iv": "Gr9Try1f7BO4GZZg",
+        "ciphertext": "26uGlbkRWfH33KHha0vf05MRp2LOlQ=="
       }
     },
     {
-      "id": "2c6421452d6934d7f0290d11",
-      "salt": "GRyuApV9xIRXCBpNcqwccw==",
+      "id": "e91434d3afc3f35303d291a2",
+      "salt": "NYlcA0ZPyHqNzuaDta3Ksg==",
       "name": {
-        "iv": "WbDP4wNj4/RMapPO",
-        "ciphertext": "lPvd4BLe7SruDBmPha7J48EsgmESUA=="
+        "iv": "9MUAt+9HZsp0RpNJ",
+        "ciphertext": "y9MFiZ8ZgDcdUjQAw+jaFcAaLAh56Q=="
       },
       "assignment": {
-        "iv": "wPL2okY27vRLfCJd",
-        "ciphertext": "6KtDgOyBo9gT7QIPHroc4JD1DWNV"
+        "iv": "pviKRjb+uPI77BYe",
+        "ciphertext": "p0W2NOObEq5Kk4FzYZ+LjZcDLWc="
       }
     },
     {
-      "id": "f142b173677cfa3f963411c7",
-      "salt": "TfpoyTOQ5Ccj3y/LsWuJBw==",
+      "id": "3ff151903777eae6cb8ac591",
+      "salt": "g4JnKcvpw5FyyM1a4wjjTw==",
       "name": {
-        "iv": "GMqZPKXVldWrojIb",
-        "ciphertext": "hZqo+XicggmiqOK6vAqrsJyuQZJO"
+        "iv": "ZbO1tcTaQTvdPo/b",
+        "ciphertext": "AHcTBF7wBPuj2rmjErNHCgiMpcM="
       },
       "assignment": {
-        "iv": "Iq5x0FDSt1nsbm59",
-        "ciphertext": "ZH3HzDUcWbmebjp0quNm3d8F5VKjugY="
+        "iv": "nkk8iDW4o0h5eMbo",
+        "ciphertext": "WbmNRkP2wSoOkpQIawxjzA0M+Dt7Z7xqxg=="
       }
     },
     {
-      "id": "ecae0577f1797d1e2c9293e5",
-      "salt": "Wk1z5vLzOyhlSmpClfKD0w==",
+      "id": "af852f85093ac6ece9cf645e",
+      "salt": "/MQb3a/5bjvFaPZMHNtIRA==",
       "name": {
-        "iv": "MB3Z/WhRLZwpsSSw",
-        "ciphertext": "Cdw7UAg2Bic7nbS8znxfwVb1AjArzvs="
+        "iv": "JLubhYyLrGmdBTkP",
+        "ciphertext": "oDiOkPUCIN3VdV+kqDC8p2eGruJbFLN6EA=="
       },
       "assignment": {
-        "iv": "Gd7tGguio7izggTy",
-        "ciphertext": "unJ9jYp+QbJ6hAzST2hwVdbf9myRDRzK4A=="
+        "iv": "RDW7PNjUxSgvmcHS",
+        "ciphertext": "d/LreC6DD5793d05VRPyNkGwlRK+bxvuNA=="
       }
     },
     {
-      "id": "0ea780c7f20829ab76ece268",
-      "salt": "1jx2XTbpuXObCBiBn9sK8Q==",
+      "id": "c5847107fa05070b6c0806d8",
+      "salt": "eSY2NFLBSHoLk9usJxX2Jw==",
       "name": {
-        "iv": "s1xLG2IDodxFj2CN",
-        "ciphertext": "wUrd8D/M/adHcUVU1yMkZobO1byabngO5Q=="
+        "iv": "Dx01u4DPPXDI52rU",
+        "ciphertext": "LtKig1WeGl4BJ2DCmZYbHlCMz0ijinIHLQ=="
       },
       "assignment": {
-        "iv": "YL1VW//MnJ82LDzk",
-        "ciphertext": "zl6bI/eCImy8KDH7EKM2SjgfvSV61jzy"
+        "iv": "ka2WFpUPuOYD3dAR",
+        "ciphertext": "fzn+TnoBnAWP9VKa4rGF3gguN7ZD"
       }
     },
     {
-      "id": "5a6d0438e3ebdcf33631fb39",
-      "salt": "LrQEgv8p7Eid1TPFQxl1eQ==",
+      "id": "1f2c9d5781a785f6bce6011f",
+      "salt": "cX+TxqZQ3RVKw1NpDJ1AMg==",
       "name": {
-        "iv": "nbq/P0xcHUyfMfFe",
-        "ciphertext": "dX+EeO5qQURWMhgIXNpDP7rIhpRDISqk"
+        "iv": "KDVZAiiUWZT4muHp",
+        "ciphertext": "/Rpfa7PC0TaWcvT+Y7W1Fj6XjaCg"
       },
       "assignment": {
-        "iv": "sROysitd5ewUAJXv",
-        "ciphertext": "sLod9x7WavhFgq3ILRTywicSNPs="
+        "iv": "qE8b9cIikauDkOUy",
+        "ciphertext": "15Di3iQTNWgWjC74903b/WSCaw=="
       }
     },
     {
-      "id": "45b75ed81f07804ff5d9dc86",
-      "salt": "LZupadzd5sj71SSpDPHU7A==",
+      "id": "48ffa38cb9dfe987702fd72a",
+      "salt": "p6InuEdI5HjOXOqmY+yZeA==",
       "name": {
-        "iv": "ru+Ubg3kw5MpDYsJ",
-        "ciphertext": "1FvERInuad81sDLRzK3yyYBgvWc="
+        "iv": "OLAAtg81v0kYVDYJ",
+        "ciphertext": "8NnDFkgPLLktdrV6msQ75fukFw=="
       },
       "assignment": {
-        "iv": "c/eAnC/gv6rtbox2",
-        "ciphertext": "TXxCqFW/bUpuaOxe6Vl3CzUqtRNB"
+        "iv": "ax2JJc813S9A1AD7",
+        "ciphertext": "az7S+F3BDVZ3R44lYacPenW3/zIHAYw="
       }
     },
     {
-      "id": "69205deaa0a47ec70837baee",
-      "salt": "8GRnRa42e1mUXJMhEmU3ww==",
+      "id": "c0fb7cac557b76a13b61ddc2",
+      "salt": "lwwMPizpjFLz8ATflGi2Ng==",
       "name": {
-        "iv": "Por11ap0hazHtxQv",
-        "ciphertext": "RYS8In7t1ytRgZJtBlBeS1nMhO78"
+        "iv": "MBd/flulqC1rqutR",
+        "ciphertext": "AkYWf1POzD3p/iQbL3FWzYd1rFEPwLg="
       },
       "assignment": {
-        "iv": "3Zjz/aTdGCkkNN/I",
-        "ciphertext": "kG0MpovjY3NpaDEqOnGvx8maBv42JrE="
+        "iv": "bXV9uXLV00JkHMg8",
+        "ciphertext": "i3DYx0vBruLDJygwpEomsH2rRkaFDQ=="
+      }
+    },
+    {
+      "id": "d8964a1228b37a03180d34bb",
+      "salt": "tVG36tNRM6I2G+Ps5UFRKQ==",
+      "name": {
+        "iv": "QfUk53/m2yAjf0pM",
+        "ciphertext": "ZHm8U3M52ikyZQL4ZTsNf48eFGAhJw=="
+      },
+      "assignment": {
+        "iv": "Gx9U8DVwd6ZLE/M3",
+        "ciphertext": "svtIt0OFzfJZmdAkcgoFV2xKN2Y="
+      }
+    },
+    {
+      "id": "e63e0e6a4f3ff4e134643906",
+      "salt": "eLAxrrH5lXABOVU4kkwEMg==",
+      "name": {
+        "iv": "JZmty3bdSq7ortxn",
+        "ciphertext": "CdhynZnZ7mr0WHY6ZRcZPnHbwi8="
+      },
+      "assignment": {
+        "iv": "LiwCdQQUDFw4yRyW",
+        "ciphertext": "NdkNKLLU11woTwiAdGyVZIWogos="
+      }
+    },
+    {
+      "id": "c63236c31922ba1b787e9157",
+      "salt": "gSR0EXJF6bFNbcT+/nwG5A==",
+      "name": {
+        "iv": "NRoE9y4pXUynNi8q",
+        "ciphertext": "SRPQuCAjhsjuc7rr86tstiNxyoA="
+      },
+      "assignment": {
+        "iv": "io/zpKz6/wYpd9vr",
+        "ciphertext": "0ADu9iyAlxV7cAq/XRIJ8uBSxbGoywUc"
+      }
+    },
+    {
+      "id": "2dbd0d60203ca935a614c23e",
+      "salt": "8J0W22gi5hkwjJ5ld1TfAA==",
+      "name": {
+        "iv": "FgUnw5NsvePgCXuy",
+        "ciphertext": "0pzeJnlRSSdMn84FEUs+51FbXMxfX2WP"
+      },
+      "assignment": {
+        "iv": "lm1i74fpncjxTCdA",
+        "ciphertext": "TT9hZgFfVoJG5XYEeJR/1sh3SDN1"
+      }
+    },
+    {
+      "id": "2e28aa1a7e29488e9a38d6ce",
+      "salt": "uJEz3xxTjd+Q4M/rFrbVnw==",
+      "name": {
+        "iv": "VX2akiwDRZdIj7GF",
+        "ciphertext": "ySW3pLQAq3KC0x+G5PJpYZwRp0kW"
+      },
+      "assignment": {
+        "iv": "cuHgWLQp64pqyfHL",
+        "ciphertext": "MmIdpz3hynYFM6IYgRmhwotl7MDbww=="
+      }
+    },
+    {
+      "id": "0558528956e4533118be3d17",
+      "salt": "h/z8oOztPD73iTA6/YX+fg==",
+      "name": {
+        "iv": "gBfgSAw8RCnu3N0D",
+        "ciphertext": "w7Ww5yvPrgwQuAdYbXamxki/X5+h2g=="
+      },
+      "assignment": {
+        "iv": "WapvPCgSfz2iLGAG",
+        "ciphertext": "hmEnRmlKSL9OArhrYGDl6S6uqh258g=="
+      }
+    },
+    {
+      "id": "1ba237bfb1218a95a4d3cd66",
+      "salt": "H71HGlR1NKGlWiCeZ/xtng==",
+      "name": {
+        "iv": "hfs/RUguE/0i+m0D",
+        "ciphertext": "OKN0xVVPtZZmth+6W33v5SWEIZ4ynw=="
+      },
+      "assignment": {
+        "iv": "YlK7mM0tyNDtZgTo",
+        "ciphertext": "f2/86VJ32RupYric+XsQO9U9x76fNA=="
+      }
+    },
+    {
+      "id": "ebe8b101cfd871030afdb1cb",
+      "salt": "hd65RYi3LChDcEwN0DO1GA==",
+      "name": {
+        "iv": "q45PJwE2jNNR9RSb",
+        "ciphertext": "MFHxOYpddr6dvxVkZ9jr6ix3jTtCkw=="
+      },
+      "assignment": {
+        "iv": "peh54UXtrDirKrQl",
+        "ciphertext": "aWShBZDq4a6OK+39hDEfNO0CRJLl"
+      }
+    },
+    {
+      "id": "e94a76d28eeb45322a000dd2",
+      "salt": "4lwK41qFATKBUyDZBflaSQ==",
+      "name": {
+        "iv": "PXIaBj7cD+XS1UOc",
+        "ciphertext": "U1kONAwgtq03ca9h7w0MUXi+0opO"
+      },
+      "assignment": {
+        "iv": "U+EV9AMzMc6QJmRt",
+        "ciphertext": "yqasGQKwKGLM75jFroLf58EeDSKNlg=="
+      }
+    },
+    {
+      "id": "1600323d9292dd65b570c525",
+      "salt": "pgXYh9gPpmcTeF3iY+F2dQ==",
+      "name": {
+        "iv": "4BxUs1KvF1ZwPsBc",
+        "ciphertext": "FWknhywhlFAgfL5e7sQaKcGNSDsZuA=="
+      },
+      "assignment": {
+        "iv": "/Mi76aMQJx95iXC/",
+        "ciphertext": "OtRue7heFiGw5ncAycFt/N8J/OdRHw=="
+      }
+    },
+    {
+      "id": "173240d58ca1971b578ddff8",
+      "salt": "qN9lmNJQGTAbSdLD+Yi0Xw==",
+      "name": {
+        "iv": "xPqS8gJAz5dVO8RN",
+        "ciphertext": "QxzcAleFzJFGk03GdzyWQrLnh8IkKA=="
+      },
+      "assignment": {
+        "iv": "Q5YM99xslTJR+k2l",
+        "ciphertext": "9RiUEZ+EoGjcSUSR9O0R3m+U3h5bPg=="
+      }
+    },
+    {
+      "id": "3122112248e666a9c418ede6",
+      "salt": "yqHxGq36SZjm/sI5MXZTQg==",
+      "name": {
+        "iv": "VLBUi2Cl+6zatgMi",
+        "ciphertext": "8yMoDYdV9MW68Fl9cFpyu0n5HDpotQ=="
+      },
+      "assignment": {
+        "iv": "58Ly5ouTpuqAh0OD",
+        "ciphertext": "HIWkqc3usxEQIMA4j0jA+jJriKgZ"
+      }
+    },
+    {
+      "id": "3533bd5e35f64ad109a14352",
+      "salt": "l0MGKxMz4brAI6jivQ/7xg==",
+      "name": {
+        "iv": "xszEdT3R9sTDxy7E",
+        "ciphertext": "9ZlwiDpjQNWvLA+6Trrdy1bzGft7"
+      },
+      "assignment": {
+        "iv": "L/NclsRoKHPTFt+H",
+        "ciphertext": "OowvrnRoMcN9Fgf9i9YVJVeMCwtNNuw="
       }
     }
   ]
